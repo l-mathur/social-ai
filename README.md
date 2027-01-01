@@ -298,6 +298,8 @@ Social-AI agents can be situated within interactions spanning social units, inte
 
 [AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society](https://arxiv.org/abs/2502.08691), arXiv, 2025
 
+[Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations](https://aclanthology.org/2025.emnlp-main.1562/), EMNLP, 2025
+
 [Value Internalization: Learning and Generalizing from Social Reward](https://escholarship.org/uc/item/5ww7n9hf), CogSci 2024
 
 
